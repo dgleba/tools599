@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# purpose: rclone for 6365 and all vision computers move older images to archive (drive dock for example)
-
-# use --log-file instead of tee..  sftp://10.4.168.141/crib/tools599/movefiles575/rclone-nas2-dock_02_uselog.sh
+# purpose: rclone for all vision computers; move older images to archive (drive dock for example)
 
 # usage:         nohup bash /ap/script/tools599/movefiles575/rclone-generic-vizpc-dock.sh &
+
+# use --log-file instead of tee..  sftp://10.4.168.141/crib/tools599/movefiles575/rclone-nas2-dock_02_uselog.sh
 
 
 
@@ -19,10 +19,9 @@ echo notes..
 nuser=qualisense&&  sudo usermod -a -G albe  $nuser; 
 nuser=albe&&  sudo usermod -a -G qualisense  $nuser; 
 
+setup eg:
+rclone config create dockpc sftp host=10.4.64.7 user=albe pass=pm13
 
-# sftp://10.4.168.141/mnt/nas1_pmda-sgenas01/mcdata
-# sftp://10.4.168.141/mnt/nas1_pmda-sgenas01/training_library_in_development  /media/albe/vi641-001/mcdata/nas_1/training_library_in_development
-# sftp://10.4.168.141/mnt/nas1_pmda-sgenas01/training_library_SGE-Rotor6365  /media/albe/vi641-001/mcdata/nas_1/training_library_SGE-Rotor6365
 
 #   --log-file=$logf --log-level INFO
 
@@ -236,7 +235,7 @@ trap "cleanup2" EXIT
 # -----------------------------------------
 # -----------------------------------------
 
-# Version 2025-02-08a
+# Version 2026-10-02
 
 # -----------------------------------------
 # -----------------------------------------
